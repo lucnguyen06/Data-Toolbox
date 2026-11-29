@@ -31,7 +31,7 @@ com.vnpay.Agribank3g?
 vn.com.agribank.ebanking.ru?
 vn.com.agribank.ebanking.cu?
 vn.com.agribank?
-com.mbmobile
+com.mbmobile?
 com.mbbank.biz.prod?
 vn.com.techcombank.bb.app?
 vn.com.techcombank.bb.corp.app?
