@@ -1,4 +1,4 @@
-# Last verified against current Google Play listings: 2026-10-01
+# Last verified against current Google Play listings: 2026-11-29
 # Scope: public official Android apps for SBV-regulated banks/credit institutions, finance companies, payment intermediaries/e-wallets and Mobile Money.
 # Licensed organizations without a public Android app/package are not listed. Existing non-SBV sections are retained separately.
 # ===== BANKS / DIGITAL BANKS =====
@@ -6,44 +6,67 @@
 # Vietcombank
 com.VCB?
 com.vcb.sme?
+com.vcb.CashUp?
+vietcombank.itcenter.vcbsmartoptv10?
 
 # BIDV
 com.vnpay.bidv?
 vn.com.bidv.ibank?
+vn.com.bidv.direct?
+com.mobile.smeasy?
+vn.com.bidv.softotp?
+vn.com.bidv.bidvhome?
 
 # VietinBank
 com.vietinbank.ipay?
 com.vietinbank.dbs.efast?
+com.vietinbank.softotp?
 
 # Agribank
 com.vnpay.Agribank3g?
+vn.com.agribank.ebanking.ru?
+vn.com.agribank.ebanking.cu?
+vn.com.agribank?
 
 # MB Bank
 com.mbmobile?
+com.mbbank.biz.prod?
 
 # Techcombank
 vn.com.techcombank.bb.app?
 vn.com.techcombank.bb.corp.app?
+com.techcombank.stk.corp?
 
 # VPBank
 com.vnpay.vpbankonline?
 com.vpbank.b2b?
+com.vpbank.smartsme?
+com.vpbank.smeconnect?
+com.vpbank.vpbanksmartotp?
 
 # ACB
 mobile.acb.com.vn?
 com.acb.acbb.prod?
+vn.mk.acb.safekey?
+com.acb.passmobile?
 
 # Sacombank
+src.com.sacombank?
 com.sacombank.ewallet?
+vn.com.sacombank.msign?
 
 # TPBank
 com.tpb.mb.gprsandroid?
 com.tpb.ebmobile?
+vn.tpbank.savy?
+vn.tpb.token.baseotp?
+vn.tpb.token.enterprise?
 
 # VIB
 com.vib.myvib2?
 com.vib.myvibsme?
 com.myvib.corp?
+com.vib.max?
 
 # SHB - current
 vn.shb.saha.mbanking?
@@ -57,51 +80,74 @@ vn.shb.dn?
 # SeABank
 vn.com.seabank.mb1?
 vn.com.seabank.seamobiledn?
+vn.com.seabank.seaotp?
 
 # MSB
 vn.com.msb.smartBanking?
+com.msb.digibank.retail?
+com.msb.digibank.business?
+vn.com.msb.mobileBanking.corp?
+com.msb.msb_digital_card_app?
 
 # OCB
 vn.com.ocb.awe?
 com.ocb.omnicib?
+com.ocb.iotpcorp?
 
 # Eximbank
 com.vnpay.EximBankOmni?
 vn.com.eximbank.business?
+vn.com.eximbank.softotp?
 
 # LPBank
 vn.com.lpb.lienviet24h?
+vn.com.lpbank.digibank?
 com.lpb.android.lpbankbiz?
+com.lpb.locphatpay?
 
 # HDBank
 com.hdbank.dihdbank?
 com.vnpay.hdbank?
+com.hdbank.dihdbiz?
+com.muadee.hdbank?
 
 # Nam A Bank
 ops.namabank.com.vn?
 
 # KienlongBank
 com.sunshine.ksbank?
+com.kienlongbank.kilobabiz.prod?
+com.kienlongbank.etoken?
+com.umee.banking?
 
 # BVBank
 vn.banvietbank.mobilebanking?
+vn.bvb.digibiz?
 
 # NCB
 com.ncb.bank?
 com.ncb.bank.biz?
+com.ncb.bank.vn?
+com.ncb.bank.otp?
 
 # PVcomBank
 com.pvcombank.retail?
+com.pvcombank.isme?
 
 # VietABank
 com.vn.vietaomni?
+com.vab.omnikhdn?
+pqh.vn.pliz.etoken?
 
 # Vietbank
 com.vn.vietbankomni?
 com.vn.vietbanksmeomni?
+com.vietbank.smartotp?
 
 # ABBank
 vn.abbank.retail?
+vn.abbank.omnichanel.business?
+com.abbank.softotp?
 
 # GPBank
 com.gpbank.app?
@@ -112,20 +158,27 @@ pgbankApp.pgbank.com.vn?
 pgbankbiz.pgbank.com.vn?
 
 # BAC A BANK
+com.bab.alphabank?
 com.bab.retailUAT?
 com.bab.corp?
 
 # SAIGONBANK
 com.vnpay.sgbank?
+com.vn.sgbsme?
 
 # Co-opBank
 com.vnpay.coopbank?
+com.vnpay.coopbanksme?
+com.step.bank.step_bank?
 
 # BAOVIET Bank
 com.vnpay.bvbank?
+com.bvb.sotp?
 
 # SCB
 com.vnpay.SCB?
+vn.com.scb.one?
+scb.com.vn.mobile.authenticator?
 
 # Vietnam Bank for Social Policies / VBSP
 com.vnpay.NHCSXH?
@@ -136,39 +189,66 @@ com.mbv.biz.prod?
 
 # Vietcombank Neo / NeoOne
 com.vcbneo.neodigibank?
+cbbank.vn.mobile?
 
 # CIMB Vietnam
 vn.cimbbank.octo?
 
 # HSBC Vietnam
 vn.hsbc.hsbcvietnam?
+com.hsbc.hsbcnet?
 
 # Standard Chartered Vietnam
 com.sc.mobilebanking.vn?
+com.sc.s2b.ng.mobile?
 
 # Shinhan Vietnam
 com.shinhan.global.vn.bank?
 
 # Woori Vietnam
 vn.com.woori.smart?
+vn.com.woori.smart.business?
 
 # Hong Leong Bank Vietnam
 vn.com.hongleongconnect.mobile?
+vn.com.hongleongconnectbiz.mobile?
 
 # Public Bank Vietnam
 com.vnpay.publicbank?
+com.PBVNSmartOTP?
 
 # Indovina Bank
 com.vnpay.ivb?
 
 # UOB Vietnam / TMRW
 com.uob.mightyvn?
+com.uob.gd.infinity?
+com.uob.biz.mobi.app?
 
 # KBank Vietnam / K PLUS
 com.kasikornbank.kplus.vn?
+com.kasikornbank.kplus.biz.vn?
 
 # BIDC Mobile Banking Vietnam
 com.vnpay.bidc?
+com.vnpay.bidcsoftib?
+
+# IBK Vietnam
+com.ibkvnglobal.online.vnglobal?
+com.ibkglobal.online.global?
+
+# ANZ Vietnam
+com.anz.transactive.global?
+com.anz.DigitalKey?
+
+# Citibank Vietnam
+com.citi.mobile.cdbe?
+
+# Cathay United Bank (CUB Vietnam)
+com.cathayholdings.vdrf?
+
+# Lao-Viet Bank
+com.lvb.retail?
 
 # Cake by VPBank
 xyz.be.cake?
@@ -194,6 +274,7 @@ com.dongabank.softotp?
 
 # FE Credit / VPBank SMBC Finance
 com.fecredit.feonline?
+vn.com.fecredit.myfe?
 
 # Home Credit Vietnam
 vn.homecredit.capp?
@@ -213,6 +294,7 @@ vn.com.shinhanfinance.ishinhan?
 
 # Mirae Asset Finance Vietnam / My Finance
 vn.mafc.mobileapp?
+vn.mafc.card?
 
 # LOTTE Finance Vietnam
 com.lotte.finance.vietnam?
@@ -220,6 +302,7 @@ digital.lottefinance.vn?
 
 # EVF / Easy Credit
 vn.evnfc.easyvoucher?
+com.evnfc.smartevf?
 
 # VietCredit
 vn.vietcredit?
@@ -235,6 +318,22 @@ com.tfsvn.mytfsvn?
 # TNEX Finance partner app
 vn.tnex.digisale?
 
+# Chailease International Leasing
+com.mis.chailease.cilc?
+
+# CEP Microfinance
+com.cep.org.vn?
+
+# Kredivo Vietnam
+vn.kredivo.android?
+
+# Fundiin
+com.fundiin.app?
+
+# F88
+vn.f88.myf88?
+com.f88.my_f88_app?
+
 
 # ===== EWALLETS / PAYMENTS =====
 
@@ -249,9 +348,11 @@ com.bplus.vtpay?
 
 # VNPAY
 vnpay.smartacccount?
+com.vnpay.authenticator?
 
 # VNPT Money
 vnptpay.vnptmedia.vnpt.com.vnptpay?
+com.vnptmedia.android.smartotp?
 
 # MobiFone Money / Mobile Money
 com.mobifone.mmdt?
@@ -261,9 +362,11 @@ com.beeasy.toppay?
 
 # Payoo
 vn.payoo?
+vn.payoo.corp?
 
 # BaoKim E-wallet
 com.baokim.wallet?
+com.tc.baokimplus?
 
 # Ngan Luong E-wallet
 com.nganluong?
@@ -282,6 +385,7 @@ vn.ninepay.ewallet?
 
 # Gpay
 vn.gutina.origin?
+vn.gpay.bizpay?
 
 # GTELPAY
 com.gtelpay.gtel?
@@ -301,15 +405,48 @@ com.epay.ewallet?
 # MobiVi
 vn.movi.mobivi?
 
+# Appota E-wallet / AppotaPay
+com.wallet.appota?
+
+# Galaxy Pay / SkyPay
+vn.galaxypay.app?
+
+# Ví Ting (Vidiva)
+vn.tingapp.wallet?
+
+# FPT Pay / SenPay
+vn.senpay?
+
+# OneFin
+vn.onefin.consumer?
+
+# EPAY Wallet
+com.epayjsc.wallet?
+
+# Vietnam Post PostPay
+com.vnpost.postpay?
+
+# Techcombank OneU / VinID
+com.vingroup.vinid?
+
+# VETC
+vn.com.vetc.app?
+
+# ePass
+com.viettel.etc.epass?
+
 
 # ===== SECURITIES / INVESTMENT (SSC / MINISTRY OF FINANCE, NOT SBV) =====
 
 # SSI
 org.ssi.iBoardSSI.Pro?
 com.ssi.ibroker?
+vn.com.ssiam.online?
 
 # VPS
 vn.com.vpbs.smartone?
+vn.com.vps.smarteasy?
+vpbs.derivative?
 
 # VNDIRECT
 vn.com.vndirect.stocks?
@@ -341,12 +478,15 @@ com.koreainvestment.vietnam?
 
 # Pinetree
 com.pinetree.alphatrading?
+com.pinetree.stock123?
+com.smartotp?
 
 # Kafi
 vn.kafi.tradeapp?
 
 # DNSE
 vn.com.encapital.arrow?
+vn.com.encapital.entrade?
 
 # Yuanta Vietnam
 com.yuanta.android.nexus.vn?
@@ -359,15 +499,80 @@ vn.com.asean.mobiletrading?
 
 # Phu Hung Securities
 com.phs.app?
+com.fss.phs?
 
 # ASAM Securities
 vn.asam.mts?
 
 # Hai Phong Securities
+vn.haseco.invest?
 vn.innotech.haseco.mts?
 
 # VikkiBankS
 vn.goline.das?
+
+# VPBank Securities (VPBankS)
+com.chungkhoanvpbank.mobiletrading?
+
+# FPT Securities (FPTS)
+com.fpts.eztrade?
+
+# Saigon - Hanoi Securities (SHS)
+vn.com.shs.shone?
+
+# ACB Securities (ACBS)
+com.acbs.trade?
+
+# KB Securities Vietnam (KBSV)
+vn.com.kbsec.kbbuddy?
+
+# Viet Dragon Securities (VDSC)
+com.vdsc.godragonpro?
+
+# Tien Phong Securities (TPS)
+com.tps.tradingApp?
+vn.innotech.mts.tps?
+
+# VietinBank Securities (VBSE)
+vn.vietinbanksc.unimobile?
+
+# Agribank Securities (Agriseco)
+com.agrs.mobiletrading?
+com.agri.mobiletrading?
+
+# Bao Viet Securities (BVSC)
+com.bvsc.mobiletrading?
+
+# Maybank Securities Vietnam
+com.maybanktrade.mobile.pro?
+
+# DSC Securities
+com.dsc.trading?
+com.dsctrading?
+
+# VIX Securities
+com.vix.vn.mts21?
+
+# LPBank Securities (LPBS)
+com.lpbs.vn.mobiletrading?
+
+# OCBS Securities
+vn.ocbs.invest?
+
+# Tan Viet Securities (TVSI)
+com.tvsi.itrademobile?
+
+# An Binh Securities (ABS)
+vn.abs.app?
+
+# Viet First Securities (VFS)
+vn.goline.vgaia.app.vfs?
+
+# JB Securities Vietnam (JBSV)
+vn.com.finavi.mts?
+
+# NH Securities Vietnam (NHSV)
+com.nhsv.nhsvpro?
 
 # ===== GOVERNMENT / PUBLIC SERVICES =====
 
@@ -383,26 +588,90 @@ com.ots.c08.vnetraffic?
 # BHXH Việt Nam - VssID
 com.bhxhapp?
 
-# Thuế - eTax Mobile
+# Thuế - eTax Mobile & TCT Auth/Invoice
 com.etax.icanhan?
+vn.gov.gdt.tct.otp?
+vn.gov.gdt.ctpasskey?
+vn.gov.gdt.tct.hddt?
 
 # VNNIC - i-SPEED
 vn.vnnic.ispeed?
 
+# Bộ Tài chính - Dịch vụ công BTC
+dcvtt_btc_hipt.dcvtt_btc_hipt?
+
+# Cục Cảnh sát PCCC - Báo cháy 114
+vn.gov.canhsatpccc.android?
+
+# GTEL / Bộ Công an - VNeCare
+vn.gtel.vnecare.app?
+
+# Văn phòng TW Đảng - iCPV TTHC
+com.vnpt.dvc.vptw?
+
+# Bộ Y tế - Sổ Mẹ và Bé
+com.somevabe.apps?
+
+# UBND TP Hà Nội - iHanoi
+com.viettel.citizens.hanoi?
+
+# TP.HCM - Công dân số TPHCM
+vn.gov.tphcm.hcmccitizen?
+
+# TP Đà Nẵng - Danang Smart City
+com.smartdngapp?
+
+# TP Huế - Hue-S
+vn.stttt.hues?
+
+# EVN - Điện lực Việt Nam
+com.evn.cskh.vn?
+cskh.evnhanoi?
+com.evnhcmc.evnmobileapp?
+vn.evnnpc.crm?
+com.evn.evncpcmobile?
+vn.evnspc.cskh.cskhevnspc.CSKHEVNSPC?
+
+# Vietnam Post - My Vietnam Post Plus
+vn.vnpost.myvnp?
+
+# Viettel Post
+com.viettel.ViettelPost?
+
+# Đường sắt Việt Nam - Vé tàu
+com.tls.dsvn.muave2?
+
 # ===== TELECOM =====
 
-# Viettel Tammi
+# Viettel Tammi & MySign CA
 com.viettel.appviettel?
-
-# Viettel - legacy My Viettel
 com.vttm.vietteldiscovery?
+com.viettel.cloud.ca.mysign?
 
-# My VNPT
+# My VNPT & VNPT SmartCA
 com.vnp.myvinaphone?
+com.vnptit.vnpt_kyso_v2?
 
-# MobiFone
+# MobiFone, MobiFone CA & Saymee
 vms.com.vn.mymobifone?
+vn.mobifone.remotesigningv2?
+vn.saymee.android?
 
 # FPT Telecom
 com.rad.hifpt?
+
+# Vietnamobile
+com.vietnamobile.vietnamobile?
+
+# iTel
+itelecom.vn.myitel?
+
+# Wintel
+com.reddi?
+
+# VNSKY
+vn.vnsky.myvnsky?
+
+# myLocal.vn (ASIM)
+com.mylocal.vn?
 
