@@ -45,6 +45,7 @@ com.ocb.omnicib?
 com.vnpay.EximBankOmni?
 vn.com.eximbank.business?
 vn.com.lpb.lienviet24h?
+vn.com.lpbank.digibank?
 com.lpb.android.lpbankbiz?
 com.hdbank.dihdbank?
 com.vnpay.hdbank?
