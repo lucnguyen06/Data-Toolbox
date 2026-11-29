@@ -2,7 +2,6 @@
 # Dòng bắt đầu '#' là chú thích. Dòng "# <TÊN-MỤC>" mở một mục; mọi dòng gói theo sau thuộc mục đó.
 # Tên mục: GOOGLE, BANKING, FINANCE, EWALLET, SECURITIES, GOVERNMENT, TELECOM, CHECKS (theo thứ tự enum).
 # Dòng gói: tên gói + hậu tố '?' = LEAF, '!' = GEN, không hậu tố = AUTO.
-# app/src/main/assets/attestation_catalog.txt. Muốn đổi catalog thì sửa file này — không sửa Kotlin.
 # GOOGLE
 android?
 com.android.vending?
