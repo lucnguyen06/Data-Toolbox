@@ -41,14 +41,12 @@ com.techcombank.stk.corp?
 com.vnpay.vpbankonline?
 com.vpbank.b2b?
 com.vpbank.smartsme?
-com.vpbank.smeconnect?
 com.vpbank.vpbanksmartotp?
 
 # ACB
 mobile.acb.com.vn?
 com.acb.acbb.prod?
 vn.mk.acb.safekey?
-com.acb.passmobile?
 
 # Sacombank
 src.com.sacombank?
@@ -103,7 +101,6 @@ vn.com.eximbank.softotp?
 vn.com.lpb.lienviet24h?
 vn.com.lpbank.digibank?
 com.lpb.android.lpbankbiz?
-com.lpb.locphatpay?
 
 # HDBank
 com.hdbank.dihdbank?
@@ -116,7 +113,6 @@ ops.namabank.com.vn?
 
 # KienlongBank
 com.sunshine.ksbank?
-com.kienlongbank.kilobabiz.prod?
 com.kienlongbank.etoken?
 com.umee.banking?
 
@@ -158,7 +154,6 @@ pgbankApp.pgbank.com.vn?
 pgbankbiz.pgbank.com.vn?
 
 # BAC A BANK
-com.bab.alphabank?
 com.bab.retailUAT?
 com.bab.corp?
 
@@ -177,7 +172,6 @@ com.bvb.sotp?
 
 # SCB
 com.vnpay.SCB?
-vn.com.scb.one?
 scb.com.vn.mobile.authenticator?
 
 # Vietnam Bank for Social Policies / VBSP
@@ -302,7 +296,6 @@ digital.lottefinance.vn?
 
 # EVF / Easy Credit
 vn.evnfc.easyvoucher?
-com.evnfc.smartevf?
 
 # VietCredit
 vn.vietcredit?
@@ -597,9 +590,6 @@ vn.gov.gdt.tct.hddt?
 # VNNIC - i-SPEED
 vn.vnnic.ispeed?
 
-# Bộ Tài chính - Dịch vụ công BTC
-dcvtt_btc_hipt.dcvtt_btc_hipt?
-
 # Cục Cảnh sát PCCC - Báo cháy 114
 vn.gov.canhsatpccc.android?
 
@@ -628,7 +618,6 @@ vn.stttt.hues?
 com.evn.cskh.vn?
 cskh.evnhanoi?
 com.evnhcmc.evnmobileapp?
-vn.evnnpc.crm?
 com.evn.evncpcmobile?
 vn.evnspc.cskh.cskhevnspc.CSKHEVNSPC?
 
@@ -643,9 +632,13 @@ com.tls.dsvn.muave2?
 
 # ===== TELECOM =====
 
-# Viettel Tammi & MySign CA
+# Viettel Tammi
 com.viettel.appviettel?
+
+# Viettel - legacy My Viettel
 com.vttm.vietteldiscovery?
+
+# Viettel MySign CA
 com.viettel.cloud.ca.mysign?
 
 # My VNPT & VNPT SmartCA

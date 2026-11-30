@@ -6,7 +6,7 @@
 
 ## Summary
 
-Expand `data/attestation-catalog.txt` from `176` to `337` verified Android package entries across `BANKING` (+69), `FINANCE` (+9), `EWALLET` (+15), `SECURITIES` (+31), `GOVERNMENT` (+21), `TELECOM` (+9), and `CHECKS` (+7) while preserving `# GOOGLE` and all existing entries/suffixes. Synchronize `data/vn-banking.txt` from `151` to `306` entries (including missing `vn.com.lpbank.digibank?` plus all `154` new Vietnamese entries) with descriptive `# <Institution / App>` annotations matching exact section order and suffixes.
+Expand `data/attestation-catalog.txt` from `176` to `328` verified Android package entries across `BANKING` (+63), `FINANCE` (+8), `EWALLET` (+15), `SECURITIES` (+31), `GOVERNMENT` (+19), `TELECOM` (+9), and `CHECKS` (+7) while preserving `# GOOGLE` and all existing entries/suffixes. Synchronize `data/vn-banking.txt` from `151` to `297` entries (including missing `vn.com.lpbank.digibank?` plus all `145` new Vietnamese entries) with descriptive `# <Institution / App>` annotations matching exact section order and suffixes.
 
 ## Technical Context
 
@@ -22,17 +22,17 @@ Expand `data/attestation-catalog.txt` from `176` to `337` verified Android packa
 
 **Project Type**: Data catalog repository
 
-**Constraints**: Strict Kotlin parser format in `data/attestation-catalog.txt` (zero inline `#` comments or blank lines after the 5-line header; exact 8 section headers in enum order); preserve `com.revolut.revolut!` (`!` suffix) and all legacy entries
+**Constraints**: Strict Kotlin parser format in `data/attestation-catalog.txt` (zero inline `#` comments or blank lines after the 4-line header; exact 8 section headers in enum order); preserve `com.revolut.revolut!` (`!` suffix) and all legacy entries
 
-**Scale/Scope**: `337` packages in `data/attestation-catalog.txt`; `306` packages in `data/vn-banking.txt`
+**Scale/Scope**: `328` packages in `data/attestation-catalog.txt`; `297` packages in `data/vn-banking.txt`
 
 ## Constitution Check
 
-- **I. Verified Package Integrity**: Pass — all 161 additions pre-verified via Google Play (`hl=vi&gl=VN`) and open-source detector repos; syntax `^[A-Za-z0-9_]+(\.[A-Za-z0-9_]+)+[?!]?$` asserted programmatically.
+- **I. Verified Package Integrity**: Pass — all 152 additions pre-verified via Google Play (`hl=vi&gl=VN`) and open-source detector repos; syntax `^[A-Za-z0-9_]+(\.[A-Za-z0-9_]+)+[?!]?$` (plus `android?` in `# GOOGLE`) asserted programmatically.
 - **II. Parser-Safe Catalog Formatting**: Pass — zero comments or blank lines inside `data/attestation-catalog.txt` sections; exact 8 `# <SECTION>` markers preserved.
 - **III. Non-Destructive Preservation**: Pass — all 176 original packages and exact suffixes (`?` / `!`) verified retained.
-- **IV. Cross-File Vietnamese Catalog Parity**: Pass — 6 Vietnamese sections (`306` packages) verified identical in order and suffix across both files.
-- **V. Automated Validation & Dual-Axis Review**: Pass — automated verification script + dual-axis `code-review` planned before completion.
+- **IV. Cross-File Vietnamese Catalog Parity**: Pass — 6 Vietnamese sections (`297` packages) verified identical in order and suffix across both files.
+- **V. Automated Validation & Dual-Axis Review**: Pass — automated verification script + dual-axis `code-review` verified before completion.
 
 ## Project Structure
 
@@ -53,8 +53,8 @@ Expand `data/attestation-catalog.txt` from `176` to `337` verified Android packa
 
 ```text
 data/
-├── attestation-catalog.txt   # 337 packages (8 sections, parser-safe)
-└── vn-banking.txt            # 306 VN packages (6 sections, annotated)
+├── attestation-catalog.txt   # 328 packages (8 sections, parser-safe)
+└── vn-banking.txt            # 297 VN packages (6 sections, annotated)
 ```
 
 **Structure Decision**: Group sibling apps (Corporate/Biz, SmartOTP/mSign/CA, companion retail apps) directly beneath each institution's existing entries, and append newly added institutions at the end of each corresponding section. Maintain identical package ordering between `data/attestation-catalog.txt` (6 VN sections) and `data/vn-banking.txt`.

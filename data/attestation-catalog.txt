@@ -38,12 +38,10 @@ com.techcombank.stk.corp?
 com.vnpay.vpbankonline?
 com.vpbank.b2b?
 com.vpbank.smartsme?
-com.vpbank.smeconnect?
 com.vpbank.vpbanksmartotp?
 mobile.acb.com.vn?
 com.acb.acbb.prod?
 vn.mk.acb.safekey?
-com.acb.passmobile?
 src.com.sacombank?
 com.sacombank.ewallet?
 vn.com.sacombank.msign?
@@ -76,14 +74,12 @@ vn.com.eximbank.softotp?
 vn.com.lpb.lienviet24h?
 vn.com.lpbank.digibank?
 com.lpb.android.lpbankbiz?
-com.lpb.locphatpay?
 com.hdbank.dihdbank?
 com.vnpay.hdbank?
 com.hdbank.dihdbiz?
 com.muadee.hdbank?
 ops.namabank.com.vn?
 com.sunshine.ksbank?
-com.kienlongbank.kilobabiz.prod?
 com.kienlongbank.etoken?
 com.umee.banking?
 vn.banvietbank.mobilebanking?
@@ -107,7 +103,6 @@ com.gpbank.app?
 com.gpbank.cmbapp?
 pgbankApp.pgbank.com.vn?
 pgbankbiz.pgbank.com.vn?
-com.bab.alphabank?
 com.bab.retailUAT?
 com.bab.corp?
 com.vnpay.sgbank?
@@ -118,7 +113,6 @@ com.step.bank.step_bank?
 com.vnpay.bvbank?
 com.bvb.sotp?
 com.vnpay.SCB?
-vn.com.scb.one?
 scb.com.vn.mobile.authenticator?
 com.vnpay.NHCSXH?
 com.mbv.mobilebanking?
@@ -174,7 +168,6 @@ vn.mafc.card?
 com.lotte.finance.vietnam?
 digital.lottefinance.vn?
 vn.evnfc.easyvoucher?
-com.evnfc.smartevf?
 vn.vietcredit?
 vn.vietcredit.vinfast.autoloan?
 com.fis.ddc.jlos.cusprod?
@@ -291,7 +284,6 @@ vn.gov.gdt.tct.otp?
 vn.gov.gdt.ctpasskey?
 vn.gov.gdt.tct.hddt?
 vn.vnnic.ispeed?
-dcvtt_btc_hipt.dcvtt_btc_hipt?
 vn.gov.canhsatpccc.android?
 vn.gtel.vnecare.app?
 com.vnpt.dvc.vptw?
@@ -303,7 +295,6 @@ vn.stttt.hues?
 com.evn.cskh.vn?
 cskh.evnhanoi?
 com.evnhcmc.evnmobileapp?
-vn.evnnpc.crm?
 com.evn.evncpcmobile?
 vn.evnspc.cskh.cskhevnspc.CSKHEVNSPC?
 vn.vnpost.myvnp?

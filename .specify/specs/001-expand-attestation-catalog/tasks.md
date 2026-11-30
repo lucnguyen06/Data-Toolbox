@@ -17,21 +17,21 @@ description: "Ordered task list for expanding attestation-catalog.txt and syncin
 
 ## Phase 2: User Story 1 - Expand `data/attestation-catalog.txt` (Priority: P1)
 
-- [x] T006 [US1] Preserve 5-line header, `# GOOGLE` (9 entries), and all 176 existing packages/suffixes in `data/attestation-catalog.txt`
-- [x] T007 [US1] Insert 69 verified packages into `# BANKING` (78 -> 147) in `data/attestation-catalog.txt`
-- [x] T008 [US1] Insert 9 verified packages into `# FINANCE` (17 -> 26) in `data/attestation-catalog.txt`
+- [x] T006 [US1] Preserve 4-line header, `# GOOGLE` (9 entries), and all 176 existing packages/suffixes in `data/attestation-catalog.txt`
+- [x] T007 [US1] Insert 63 verified packages into `# BANKING` (78 -> 141) in `data/attestation-catalog.txt`
+- [x] T008 [US1] Insert 8 verified packages into `# FINANCE` (17 -> 25) in `data/attestation-catalog.txt`
 - [x] T009 [US1] Insert 15 verified packages into `# EWALLET` (21 -> 36) in `data/attestation-catalog.txt`
 - [x] T010 [US1] Insert 31 verified packages into `# SECURITIES` (25 -> 56) in `data/attestation-catalog.txt`
-- [x] T011 [US1] Insert 21 verified packages into `# GOVERNMENT` (6 -> 27) in `data/attestation-catalog.txt`
+- [x] T011 [US1] Insert 19 verified packages into `# GOVERNMENT` (6 -> 25) in `data/attestation-catalog.txt`
 - [x] T012 [US1] Insert 9 verified packages into `# TELECOM` (5 -> 14) in `data/attestation-catalog.txt`
 - [x] T013 [US1] Insert 7 verified packages into `# CHECKS` before `com.revolut.revolut!` (15 -> 22) in `data/attestation-catalog.txt`
 
 ## Phase 3: User Story 2 - Sync `data/vn-banking.txt` (Priority: P2)
 
 - [x] T014 [US2] Update verification date header to `2026-11-29` and sync `vn.com.lpbank.digibank?` in `data/vn-banking.txt`
-- [x] T015 [US2] Add all 154 new Vietnamese packages under annotated `# <Institution / App>` groups across the 6 VN sections in `data/vn-banking.txt` (151 -> 306) matching exact order and suffixes of `data/attestation-catalog.txt`
+- [x] T015 [US2] Add all 145 new Vietnamese packages under annotated `# <Institution / App>` groups across the 6 VN sections in `data/vn-banking.txt` (151 -> 297) matching exact order and suffixes of `data/attestation-catalog.txt`
 
 ## Phase 4: Verification & Review
 
-- [x] T016 Run automated sandboxed Python verification asserting parser invariants, syntax, uniqueness, preservation, section counts, and exact 1-to-1 parity (`ALL CHECKS PASSED: catalog=337, vn_banking=306`)
+- [ ] T016 Run automated sandboxed Python verification asserting parser invariants, syntax, uniqueness, preservation, section counts, and exact 1-to-1 parity (`ALL CHECKS PASSED: catalog=328, vn_banking=297`)
 - [ ] T017 Update this task list with completed checkboxes and run dual-axis `code-review` (Standards + Spec) against `git diff data/`

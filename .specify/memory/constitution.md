@@ -7,7 +7,7 @@ Every Android package identifier added to `data/` MUST be an authentic, verified
 
 ### II. Parser-Safe Catalog Formatting (`data/attestation-catalog.txt`)
 `data/attestation-catalog.txt` is consumed directly by Kotlin (`app/src/main/assets/attestation_catalog.txt`).
-- Lines 1–5 are the file header comments.
+- Lines 1–4 are the file header comments.
 - Thereafter, the **only** lines beginning with `#` MUST be the exact 8 enum section headers in order: `# GOOGLE`, `# BANKING`, `# FINANCE`, `# EWALLET`, `# SECURITIES`, `# GOVERNMENT`, `# TELECOM`, `# CHECKS`.
 - **Zero** inline `#` comments, **zero** organization `#` comments, and **zero** blank lines are permitted anywhere inside or after `# GOOGLE`.
 
